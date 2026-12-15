@@ -73,6 +73,7 @@
 - [Perplexity](https://www.perplexity.ai/) — `Freemium` AI 搜索 / research 工具，适合快速查品类趋势、竞品资料和海外媒体观点；结论要点开来源核对，别直接当真理。
 - [Exploding Topics](https://explodingtopics.com/) — `Freemium` 看早期趋势词、还没火起来的蓝海赛道。英文，适合做品牌站找方向。
 - [Google Trends](https://trends.google.com/) — `免费` 最朴素也最该用的，验证需求的季节性、地域分布、是不是伪需求。免费的东西别嫌寒酸。
+- [Amazon Reviews MCP（OpenAny）](https://github.com/siopenany/just-mcps/tree/main/packages/amazon-review-research-mcp) — `付费` 开源（Apache-2.0）MCP 服务器，让 Claude、Cursor 等 AI 助手按 ASIN 读亚马逊商品详情、抽样筛选普通评论和热门评论，适合做竞品对比、从差评里挖改进点。服务器本身免费，数据调用要用 OpenAny Key 按次计费；评论是抽样，不能当全量或缺陷率统计。
 
 ---
 
