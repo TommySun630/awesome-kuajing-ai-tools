@@ -118,6 +118,7 @@
 - [AdCreative.ai](https://www.adcreative.ai/) — `付费` 批量生成广告图、广告文案和产品视频，还能给素材打分，适合 Meta / Google 投流前快速出变体。
 - [Arcads](https://www.arcads.ai/) — `付费` 主打「真人 UGC 口播感」的 AI 演员广告，欧美投流卖家用得多。
 - [Topview AI](https://www.topview.ai/) — `Freemium` 产品链接一键转带货短视频，和 Creatify 是同类，可以对比着试。
+- [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) — `付费` 从商品图和简报生成目标语言的旁白视频，适合跨境卖家做产品讲解样片；每种语言要单独生成，发布前需复核商品细节和字幕。
 
 **AI 配音（商业 + 开源省钱版）**
 
